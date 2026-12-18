@@ -1,0 +1,75 @@
+{
+  "mandant": {
+    "name": "Muster Handels GmbH",
+    "uid": "ATU12345678"
+  },
+  "buchsymbole": {
+    "ER": "ER",
+    "EG": "EG",
+    "AR": "AR",
+    "AG": "AG"
+  },
+  "belegnr_start": {
+    "ER": 1,
+    "EG": 1,
+    "AR": 1,
+    "AG": 1
+  },
+  "steuercodes": {
+    "vorsteuer": "2",
+    "umsatzsteuer": "1",
+    "ig_erwerb": "9",
+    "reverse_charge": "19",
+    "steuerfrei": ""
+  },
+  "steuersaetze": [
+    20,
+    13,
+    10,
+    0
+  ],
+  "eigenverbrauch_prozent": 20,
+  "partner": [
+    {
+      "uid": "ATU87654321",
+      "name": "Papier & Co KG",
+      "konto": "33001",
+      "gkonto": "7600",
+      "steuerfall": "inland",
+      "stichworte": [
+        {
+          "enthaelt": "toner",
+          "gkonto": "7610"
+        },
+        {
+          "enthaelt": "fachbuch",
+          "gkonto": "7650"
+        }
+      ]
+    },
+    {
+      "uid": "ATU23456781",
+      "name": "Elektro Gruber e.U.",
+      "konto": "33002",
+      "gkonto": "7200",
+      "stichworte": [
+        {
+          "enthaelt": "arbeitszeit",
+          "gkonto": "7210"
+        }
+      ]
+    },
+    {
+      "uid": "ATU34567810",
+      "name": "Reinigung Blitzblank GmbH",
+      "konto": "33003",
+      "gkonto": "7300"
+    },
+    {
+      "uid": "ATU45678102",
+      "name": "Gasthof Seewirt KG",
+      "konto": "20001",
+      "gkonto": "4000"
+    }
+  ]
+}

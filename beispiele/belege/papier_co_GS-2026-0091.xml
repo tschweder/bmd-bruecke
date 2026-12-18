@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Invoice xmlns="http://www.ebinterface.at/schema/6p1/" GeneratingSystem="Pruefer-Generator 1.0" DocumentType="CreditMemo" InvoiceCurrency="EUR">
+  <InvoiceNumber>GS-2026-0091</InvoiceNumber>
+  <InvoiceDate>2026-11-14</InvoiceDate>
+  <Delivery>
+    <Date>2026-11-14</Date>
+  </Delivery>
+  <Biller>
+    <VATIdentificationNumber>ATU87654321</VATIdentificationNumber>
+    <Address>
+      <Name>Papier &amp; Co KG</Name>
+      <Street>Papiergasse 7</Street>
+      <Town>Wien</Town>
+      <ZIP>1160</ZIP>
+      <Country CountryCode="AT">Österreich</Country>
+    </Address>
+  </Biller>
+  <InvoiceRecipient>
+    <VATIdentificationNumber>ATU12345678</VATIdentificationNumber>
+    <Address>
+      <Name>Muster Handels GmbH</Name>
+      <Street>Musterstraße 1</Street>
+      <Town>Wien</Town>
+      <ZIP>1040</ZIP>
+      <Country CountryCode="AT">Österreich</Country>
+    </Address>
+  </InvoiceRecipient>
+  <Details>
+    <ItemList>
+      <ListLineItem>
+        <PositionNumber>1</PositionNumber>
+        <Description>Rücknahme Toner HP 305A schwarz, originalverpackt</Description>
+        <Quantity Unit="STK">1</Quantity>
+        <UnitPrice>89.00</UnitPrice>
+        <TaxItem>
+          <TaxableAmount>89.00</TaxableAmount>
+          <TaxPercent TaxCategoryCode="S">20</TaxPercent>
+        </TaxItem>
+        <LineItemAmount>89.00</LineItemAmount>
+      </ListLineItem>
+    </ItemList>
+  </Details>
+  <Tax>
+    <TaxItem>
+      <TaxableAmount>89.00</TaxableAmount>
+      <TaxPercent TaxCategoryCode="S">20</TaxPercent>
+      <TaxAmount>17.80</TaxAmount>
+    </TaxItem>
+  </Tax>
+  <TotalGrossAmount>106.80</TotalGrossAmount>
+  <PayableAmount>106.80</PayableAmount>
+  <PaymentMethod>
+    <UniversalBankTransaction>
+      <BeneficiaryAccount>
+        <IBAN>AT611904300234573201</IBAN>
+      </BeneficiaryAccount>
+    </UniversalBankTransaction>
+  </PaymentMethod>
+  <PaymentConditions>
+    <DueDate>2026-12-14</DueDate>
+  </PaymentConditions>
+</Invoice>

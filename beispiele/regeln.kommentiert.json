@@ -1,0 +1,116 @@
+{
+  "_kommentar": [
+    "Beispiel-Regeldatei für bmd-bruecke. Eine solche Datei gibt es je Mandant.",
+    "JSON kennt keine Kommentare. Deshalb stehen Erklärungen in Schlüsseln, die mit _ beginnen;",
+    "das Werkzeug überspringt sie. Sie können sie stehen lassen oder löschen.",
+    "Achtung: Texte immer in \"doppelten Anführungszeichen\", zwischen Einträgen ein Komma, nach dem letzten keines."
+  ],
+
+  "_mandant": "Pflicht. Die UID entscheidet die Richtung: Stellt der Mandant aus, ist es eine Ausgangsrechnung.",
+  "mandant": {
+    "name": "Muster Handels GmbH",
+    "uid": "ATU12345678"
+  },
+
+  "_buchsymbole": "Pflicht. Buchungssymbole in BMD je Belegart: ER/EG Eingangsrechnung/-gutschrift, AR/AG Ausgangsrechnung/-gutschrift.",
+  "buchsymbole": {
+    "ER": "ER",
+    "EG": "EG",
+    "AR": "AR",
+    "AG": "AG"
+  },
+
+  "_belegnr_start": "Optional (Standard 1). Erste Belegnummer je Belegart in diesem Lauf, z. B. die nächste freie Nummer in BMD.",
+  "belegnr_start": {
+    "ER": 1,
+    "EG": 1,
+    "AR": 1,
+    "AG": 1
+  },
+
+  "_steuercodes": [
+    "Pflicht. Steuercodes Ihrer BMD-Kanzlei je Steuerfall (kanzleispezifisch, bitte in BMD nachsehen).",
+    "Leerer Text \"\" heißt: Zeile ohne Steuercode, ohne Prozent und ohne Steuer übergeben.",
+    "Fehlt ein Schlüssel ganz, werden Belege mit diesem Steuerfall nicht gebucht (STEUERSATZ_UNBEKANNT)."
+  ],
+  "steuercodes": {
+    "vorsteuer": "2",
+    "umsatzsteuer": "1",
+    "ig_erwerb": "9",
+    "reverse_charge": "19",
+    "steuerfrei": ""
+  },
+
+  "_steuersaetze": "Pflicht. Steuersätze, die automatisch gebucht werden dürfen. Belege mit anderen Sätzen landen in der Unklar-Liste.",
+  "steuersaetze": [20, 13, 10, 0],
+
+  "_eigenverbrauch_prozent": "Optional (Standard 20). Satz für die Erwerbsteuer bei ig. Erwerb und Reverse Charge.",
+  "eigenverbrauch_prozent": 20,
+
+  "_partner": [
+    "Pflicht (darf eine leere Liste [] sein). Je Lieferant oder Kunde ein Eintrag.",
+    "uid: UID-Nummer (Leerzeichen und Kleinschreibung egal). name: Name wie auf der Rechnung.",
+    "Gefunden wird über die UID. Nur wenn der Beleg keine UID hat, wird über den Namen gesucht.",
+    "konto: Personenkonto (Kreditor/Debitor). gkonto: Standard-Sachkonto (Aufwand/Erlös).",
+    "steuerfall: inland (Standard), ig_erwerb oder reverse_charge – nur bei Eingangsrechnungen wichtig.",
+    "stichworte: nur für E-Rechnungen (XML). Enthält ein Positionstext das Stichwort, gilt dessen gkonto. Die erste passende Regel gewinnt."
+  ],
+  "partner": [
+    {
+      "_kommentar": "Lieferant mit Stichworten: Toner und Fachbücher auf eigene Konten, alles andere auf 7600.",
+      "uid": "ATU87654321",
+      "name": "Papier & Co KG",
+      "konto": "33001",
+      "gkonto": "7600",
+      "steuerfall": "inland",
+      "stichworte": [
+        {"enthaelt": "toner", "gkonto": "7610"},
+        {"enthaelt": "fachbuch", "gkonto": "7650"}
+      ]
+    },
+    {
+      "uid": "ATU23456781",
+      "name": "Elektro Gruber e.U.",
+      "konto": "33002",
+      "gkonto": "7200",
+      "stichworte": [
+        {"enthaelt": "arbeitszeit", "gkonto": "7210"}
+      ]
+    },
+    {
+      "uid": "ATU34567810",
+      "name": "Reinigung Blitzblank GmbH",
+      "konto": "33003",
+      "gkonto": "7300"
+    },
+    {
+      "_kommentar": "Kunde (Debitor): Ausgangsrechnungen an ihn werden auf das Erlöskonto 4000 gebucht.",
+      "uid": "ATU45678102",
+      "name": "Gasthof Seewirt KG",
+      "konto": "20001",
+      "gkonto": "4000"
+    },
+    {
+      "_kommentar": "Erfundener Lieferant aus Deutschland: innergemeinschaftlicher Erwerb, Rechnung ohne USt.",
+      "uid": "DE999999999",
+      "name": "Beispiel Werkzeug GmbH",
+      "konto": "33090",
+      "gkonto": "5000",
+      "steuerfall": "ig_erwerb"
+    },
+    {
+      "_kommentar": "Erfundener Bauunternehmer: Bauleistung mit Übergang der Steuerschuld (Reverse Charge).",
+      "uid": "ATU99999990",
+      "name": "Beispiel Bau GmbH",
+      "konto": "33091",
+      "gkonto": "5200",
+      "steuerfall": "reverse_charge"
+    },
+    {
+      "_kommentar": "Erfundene Kleinunternehmerin ohne UID: wird über den exakten Namen gefunden (nur bei E-Rechnungen ohne UID).",
+      "name": "Beispiel Grafik Anna Muster",
+      "konto": "33092",
+      "gkonto": "7400"
+    }
+  ]
+}

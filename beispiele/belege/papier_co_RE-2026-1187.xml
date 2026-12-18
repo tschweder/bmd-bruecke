@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Invoice xmlns="http://www.ebinterface.at/schema/6p1/" GeneratingSystem="Pruefer-Generator 1.0" DocumentType="Invoice" InvoiceCurrency="EUR">
+  <InvoiceNumber>RE-2026-1187</InvoiceNumber>
+  <InvoiceDate>2026-11-03</InvoiceDate>
+  <Delivery>
+    <Date>2026-11-03</Date>
+  </Delivery>
+  <Biller>
+    <VATIdentificationNumber>ATU87654321</VATIdentificationNumber>
+    <Address>
+      <Name>Papier &amp; Co KG</Name>
+      <Street>Papiergasse 7</Street>
+      <Town>Wien</Town>
+      <ZIP>1160</ZIP>
+      <Country CountryCode="AT">Österreich</Country>
+    </Address>
+  </Biller>
+  <InvoiceRecipient>
+    <VATIdentificationNumber>ATU12345678</VATIdentificationNumber>
+    <Address>
+      <Name>Muster Handels GmbH</Name>
+      <Street>Musterstraße 1</Street>
+      <Town>Wien</Town>
+      <ZIP>1040</ZIP>
+      <Country CountryCode="AT">Österreich</Country>
+    </Address>
+  </InvoiceRecipient>
+  <Details>
+    <ItemList>
+      <ListLineItem>
+        <PositionNumber>1</PositionNumber>
+        <Description>Kopierpapier A4 80 g, 10 Pakete</Description>
+        <Quantity Unit="STK">10</Quantity>
+        <UnitPrice>4.29</UnitPrice>
+        <TaxItem>
+          <TaxableAmount>42.90</TaxableAmount>
+          <TaxPercent TaxCategoryCode="S">20</TaxPercent>
+        </TaxItem>
+        <LineItemAmount>42.90</LineItemAmount>
+      </ListLineItem>
+      <ListLineItem>
+        <PositionNumber>2</PositionNumber>
+        <Description>Toner HP 305A schwarz</Description>
+        <Quantity Unit="STK">1</Quantity>
+        <UnitPrice>89.00</UnitPrice>
+        <TaxItem>
+          <TaxableAmount>89.00</TaxableAmount>
+          <TaxPercent TaxCategoryCode="S">20</TaxPercent>
+        </TaxItem>
+        <LineItemAmount>89.00</LineItemAmount>
+      </ListLineItem>
+      <ListLineItem>
+        <PositionNumber>3</PositionNumber>
+        <Description>Fachbuch Umsatzsteuer kompakt 2026</Description>
+        <Quantity Unit="STK">1</Quantity>
+        <UnitPrice>38.00</UnitPrice>
+        <TaxItem>
+          <TaxableAmount>38.00</TaxableAmount>
+          <TaxPercent TaxCategoryCode="AA">10</TaxPercent>
+        </TaxItem>
+        <LineItemAmount>38.00</LineItemAmount>
+      </ListLineItem>
+    </ItemList>
+  </Details>
+  <Tax>
+    <TaxItem>
+      <TaxableAmount>131.90</TaxableAmount>
+      <TaxPercent TaxCategoryCode="S">20</TaxPercent>
+      <TaxAmount>26.38</TaxAmount>
+    </TaxItem>
+    <TaxItem>
+      <TaxableAmount>38.00</TaxableAmount>
+      <TaxPercent TaxCategoryCode="AA">10</TaxPercent>
+      <TaxAmount>3.80</TaxAmount>
+    </TaxItem>
+  </Tax>
+  <TotalGrossAmount>200.08</TotalGrossAmount>
+  <PayableAmount>200.08</PayableAmount>
+  <PaymentMethod>
+    <UniversalBankTransaction>
+      <BeneficiaryAccount>
+        <IBAN>AT611904300234573201</IBAN>
+      </BeneficiaryAccount>
+    </UniversalBankTransaction>
+  </PaymentMethod>
+  <PaymentConditions>
+    <DueDate>2026-12-03</DueDate>
+  </PaymentConditions>
+</Invoice>

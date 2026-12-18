@@ -1,0 +1,9 @@
+satzart;konto;gkonto;belegnr;belegdatum;buchdatum;buchsymbol;buchcode;prozent;steuercode;betrag;steuer;text;kost;extbelegnr;gegenbuchkz;verbuchkz;skontopz;skontotage;dokument
+0;33001;7600;1;03.11.2026;03.11.2026;ER;2;20;2;-51,48;8,58;Papier & Co KG RE-2026-1187;;RE-2026-1187;E;A;;;papier_co_RE-2026-1187.xml
+0;33001;7610;1;03.11.2026;03.11.2026;ER;2;20;2;-106,80;17,80;Papier & Co KG RE-2026-1187;;RE-2026-1187;E;A;;;papier_co_RE-2026-1187.xml
+0;33001;7650;1;03.11.2026;03.11.2026;ER;2;10;2;-41,80;3,80;Papier & Co KG RE-2026-1187;;RE-2026-1187;E;A;;;papier_co_RE-2026-1187.xml
+0;33002;7200;2;05.11.2026;05.11.2026;ER;2;20;2;-621,60;103,60;Elektro Gruber e.U. 2026-0815;;2026-0815;E;A;2;14;gruber_2026-0815.xml
+0;33002;7210;2;05.11.2026;05.11.2026;ER;2;20;2;-489,60;81,60;Elektro Gruber e.U. 2026-0815;;2026-0815;E;A;2;14;gruber_2026-0815.xml
+0;33003;7300;3;10.11.2026;10.11.2026;ER;2;20;2;-768,00;128,00;Reinigung Blitzblank GmbH BB-26-0412;;BB-26-0412;E;A;;;blitzblank_2026-11.pdf
+0;33001;7610;1;14.11.2026;14.11.2026;EG;2;20;2;106,80;-17,80;Papier & Co KG GS-2026-0091;;GS-2026-0091;E;A;;;papier_co_GS-2026-0091.xml
+0;20001;4000;1;12.11.2026;12.11.2026;AR;1;20;1;258,12;-43,02;Gasthof Seewirt KG AR-2026-0042;;AR-2026-0042;E;A;;;AR_2026_0042.pdf
